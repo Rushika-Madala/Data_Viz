@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rushika Olympics Visualisation</title>
+      <script src="https://d3js.org/d3.v7.min.js"></script>
+      <script src="https://unpkg.com/topojson@3"></script>
+
+    <script src="https://unpkg.com/d3-array@1"></script>
+    <script src="https://unpkg.com/d3-collection@1"></script>
+    <script src="https://unpkg.com/d3-path@1"></script>
+    <script src="https://unpkg.com/d3-shape@1"></script>
+    <script src="https://unpkg.com/d3-sankey@0.12.3/dist/d3-sankey.min.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1 class="title">How many medals do countries win per buck spent?</h1>
+
+    <div id="app-container">
+        <div id="globe-container">
+            <svg id="globe" width="800" height="800"></svg>
+        </div>
+
+        <div id="overlay"></div>
+    </div>
+
+    <script type="module" src="main.js"></script>
+
+    <div id="footnote">
+        <p>
+            <h3>How to interpret the Bang For Your Buck Factor or Medal Efficiency:</h3>
+            This visualization aims to show how efficiently, a country converts government sports spending into Olympic success.
+        <br>
+        Higher value mean more medals won per unit of spending (% of GDP).
+    </div>
+</body>
+</html>

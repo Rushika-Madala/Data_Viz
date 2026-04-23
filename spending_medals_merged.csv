@@ -1,0 +1,99 @@
+COUNTRY,SECTOR_GROUP,spending_gdp,country_name,country_code,Gold,Silver,Bronze,Total
+Argentina,central government,0.005969685,Argentina,AR,21,26,30,77
+Australia,central government,0.026072775,Australia,AU,170,180,216,566
+Australia,local government,0.253879061,Australia,AU,170,180,216,566
+Australia,state government,0.115112456,Australia,AU,170,180,216,566
+Bahamas,central government,0.034678111,Bahamas,BS,8,2,6,16
+Belgium,local government,0.33168098,Belgium,BE,45,58,61,164
+Belgium,state government,0.067074073,Belgium,BE,45,58,61,164
+Brazil,central government,0.012042884,Brazil,BR,37,42,71,150
+Brazil,local government,0.094534621,Brazil,BR,37,42,71,150
+Brazil,state government,0.030247826,Brazil,BR,37,42,71,150
+Bulgaria,central government,0.079465872,Bulgaria,BG,55,90,85,230
+Bulgaria,local government,0.085681484,Bulgaria,BG,55,90,85,230
+Burkina Faso,central government,0.075436447,Burkina Faso,BF,0,0,1,1
+Chile,central government,0.081371966,Chile,CL,2,7,4,13
+Costa Rica,central government,0.032458372,Costa Rica,CR,1,1,2,4
+Cyprus,central government,0.18821324,Cyprus,CY,0,1,0,1
+Cyprus,local government,0.165783036,Cyprus,CY,0,1,0,1
+Czech Republic,central government,0.112791857,Czech Republic,CZ,29,32,39,100
+Czech Republic,local government,0.296137908,Czech Republic,CZ,29,32,39,100
+Denmark,central government,0.048110724,Denmark,DK,48,78,79,205
+Denmark,local government,0.353769026,Denmark,DK,48,78,79,205
+Dominican Republic,central government,0.039184624,Dominican Republic,DO,3,5,4,12
+Dominican Republic,local government,0.01100181,Dominican Republic,DO,3,5,4,12
+Ecuador,central government,0.08459537,Ecuador,EC,3,2,0,5
+Finland,central government,0.069535549,Finland,FI,142,150,183,475
+Finland,local government,0.415914154,Finland,FI,142,150,183,475
+France,central government,0.022455414,France,FR,262,289,330,881
+France,local government,0.519578057,France,FR,262,289,330,881
+Georgia,central government,0.169288284,Georgia,GE,10,12,18,40
+Georgia,local government,0.214093455,Georgia,GE,10,12,18,40
+Great Britain,central government,0.043774263,Great Britain,GB,294,321,325,940
+Great Britain,local government,0.220543493,Great Britain,GB,294,321,325,940
+Greece,central government,0.072425525,Greece,GR,35,45,39,119
+Greece,local government,0.149543569,Greece,GR,35,45,39,119
+Guatemala,central government,0.099225343,Guatemala,GT,0,1,0,1
+Guatemala,local government,0.036795355,Guatemala,GT,0,1,0,1
+Hungary,central government,0.199599562,Hungary,HU,183,155,180,518
+Hungary,local government,0.248478941,Hungary,HU,183,155,180,518
+Iceland,central government,0.037881,Iceland,IS,0,2,2,4
+Iceland,local government,1.427129815,Iceland,IS,0,2,2,4
+Ireland,central government,0.08901641,Ireland,IE,11,10,14,35
+Ireland,local government,0.051466897,Ireland,IE,11,10,14,35
+Israel,central government,0.090619085,Israel,IL,3,1,9,13
+Israel,local government,0.256370114,Israel,IL,3,1,9,13
+Italy,central government,0.186238071,Italy,IT,259,229,268,756
+Italy,local government,0.090927631,Italy,IT,259,229,268,756
+Jordan,central government,0.105662619,Jordan,JO,1,1,1,3
+Kenya,central government,0.058183114,Kenya,KE,35,42,35,112
+Kyrgyzstan,central government,0.119553833,Kyrgyzstan,KG,0,3,4,7
+Kyrgyzstan,local government,0.046258754,Kyrgyzstan,KG,0,3,4,7
+Luxembourg,central government,0.088225806,Luxembourg,LU,2,3,0,5
+Luxembourg,local government,0.374970984,Luxembourg,LU,2,3,0,5
+Mauritius,central government,0.096222197,Mauritius,MU,0,0,1,1
+Mauritius,local government,0.042621575,Mauritius,MU,0,0,1,1
+Mauritius,state government,0.018090442,Mauritius,MU,0,0,1,1
+Mongolia,central government,0.127391486,Mongolia,MN,2,11,17,30
+Mongolia,local government,0.114995368,Mongolia,MN,2,11,17,30
+Netherlands,central government,0.016920987,Netherlands,NL,147,154,166,467
+Netherlands,local government,0.522999975,Netherlands,NL,147,154,166,467
+Norway,central government,0.074716819,Norway,NO,209,183,174,566
+Norway,local government,0.267658008,Norway,NO,209,183,174,566
+Panama,central government,0.10997634,Panama,PA,1,0,2,3
+Philippines,central government,0.00481956,Philippines,PH,1,5,8,14
+Poland,central government,0.049706847,Poland,PL,79,95,147,321
+Poland,local government,0.355713351,Poland,PL,79,95,147,321
+Portugal,central government,0.031123999,Portugal,PT,5,9,14,28
+Portugal,local government,0.3192532,Portugal,PT,5,9,14,28
+Republic of Moldova,central government,0.162385255,Republic of Moldova,MD,0,2,4,6
+Republic of Moldova,local government,0.162916937,Republic of Moldova,MD,0,2,4,6
+Romania,central government,0.093238577,Romania,RO,89,97,121,307
+Romania,local government,0.219233836,Romania,RO,89,97,121,307
+Russian Federation,central government,0.026408637,Russian Federation,RU,197,167,189,553
+Russian Federation,local government,0.115366247,Russian Federation,RU,197,167,189,553
+Russian Federation,state government,0.232384136,Russian Federation,RU,197,167,189,553
+Samoa,central government,0.022360019,Samoa,WS,0,1,0,1
+Singapore,central government,0.11733813,Singapore,SG,1,2,2,5
+Slovakia,central government,0.083629442,Slovakia,SK,14,18,10,42
+Slovakia,local government,0.143006121,Slovakia,SK,14,18,10,42
+South Africa,central government,0.041734972,South Africa,ZA,27,33,29,89
+South Africa,local government,0.219870052,South Africa,ZA,27,33,29,89
+South Africa,state government,0.044425196,South Africa,ZA,27,33,29,89
+Spain,central government,0.012363473,Spain,ES,49,73,52,174
+Spain,local government,0.339480216,Spain,ES,49,73,52,174
+Spain,state government,0.032819673,Spain,ES,49,73,52,174
+Sweden,central government,0.117045189,Sweden,SE,208,225,237,670
+Sweden,local government,0.591830343,Sweden,SE,208,225,237,670
+Switzerland,central government,0.028670879,Switzerland,CH,116,126,128,370
+Switzerland,local government,0.266692707,Switzerland,CH,116,126,128,370
+Switzerland,state government,0.04583708,Switzerland,CH,116,126,128,370
+Thailand,central government,0.039638729,Thailand,TH,10,8,17,35
+Trinidad and Tobago,central government,0.11918973,Trinidad and Tobago,TT,0,2,6,8
+Turkey,central government,0.075048357,Turkey,TR,41,26,36,103
+Turkey,local government,0.113478059,Turkey,TR,41,26,36,103
+Uganda,local government,0.001055093,Uganda,UG,4,4,3,11
+Ukraine,central government,0.07634424,Ukraine,UA,38,38,72,148
+Ukraine,local government,0.147264081,Ukraine,UA,38,38,72,148
+United Arab Emirates,central government,0.013001704,United Arab Emirates,AE,1,0,1,2
+Zambia,central government,0.030593023,Zambia,ZM,0,1,1,2
